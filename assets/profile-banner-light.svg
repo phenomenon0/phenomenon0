@@ -24,7 +24,7 @@
 
   <g font-family="Georgia, 'Times New Roman', serif">
     <text x="712" y="76" fill="#a8421f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.09em">NOTE</text>
-    <text x="712" y="102" fill="#141413" font-size="18" font-style="italic">&ldquo;I meditate in deep data.&rdquo;</text>
+    <text x="712" y="102" fill="#141413" font-size="18" font-style="italic">&#x201C;I meditate in deep data.&#x201D;</text>
     <text x="712" y="130" fill="#6d6b64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">femiadeniran.com</text>
   </g>
 </svg>
