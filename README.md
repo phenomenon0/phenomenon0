@@ -22,9 +22,9 @@
 
 AI systems engineer and founder of **[OmenWorks](https://omenworks.dev/)**. I build binary data formats, formally verified runtimes, vector storage, transport protocols, and low-level local AI compute tools—and write visual essays on quantization and software physics at **[Mostly Quantized](https://mostlyquantized.com/)**.
 
-### Flagships — [Cowrie (`Neumenon/cowrie`)](https://github.com/Neumenon/cowrie) &amp; [Eureka Engine (`phenomenon0/eureka-engine`)](https://github.com/phenomenon0/eureka-engine)
+### Flagships — [Cowrie (`OmenWorks/cowrie`)](https://github.com/OmenWorks/cowrie) &amp; [Eureka Engine (`phenomenon0/eureka-engine`)](https://github.com/phenomenon0/eureka-engine)
 
-#### 01 · [Cowrie (`Neumenon/cowrie`)](https://github.com/Neumenon/cowrie)
+#### 01 · [Cowrie (`OmenWorks/cowrie`)](https://github.com/OmenWorks/cowrie)
 
 A canonical binary container and zero-dependency runtime (`Rust`, `C`, `Python`, `80 KiB` zero-import `WASM`, Apache-2.0) for live AI agents, cross-restart GPU inference state, and wire-level capability security.
 
@@ -56,9 +56,9 @@ A unified, zero-cloud local AI engine (`Bend`, `C11`, `CUDA PTX`, `Apple Metal`,
 
 | Domain | Repositories | Summary |
 |---|---|---|
-| **Flagship AI Runtimes** | [`Neumenon/cowrie`](https://github.com/Neumenon/cowrie) · [`eureka-engine`](https://github.com/phenomenon0/eureka-engine) | Canonical binary container, MCP virtualization proxy (`cowrie-ai`), 16 KB `CWSP` StatePages, and unified local AI + 7-engine Creative GPU runtime (`CUDA`, `Metal`, `Vulkan`, `iOS`, `Android`, and [live browser WebGPU](https://phenomenon0.github.io/eureka-engine/)). |
+| **Flagship AI Runtimes** | [`OmenWorks/cowrie`](https://github.com/OmenWorks/cowrie) · [`eureka-engine`](https://github.com/phenomenon0/eureka-engine) | Canonical binary container, MCP virtualization proxy (`cowrie-ai`), 16 KB `CWSP` StatePages, and unified local AI + 7-engine Creative GPU runtime (`CUDA`, `Metal`, `Vulkan`, `iOS`, `Android`, and [live browser WebGPU](https://phenomenon0.github.io/eureka-engine/)). |
 | **Formal Verification** | [`bend-py`](https://github.com/phenomenon0/bend-py) · [`bend-u64`](https://github.com/phenomenon0/bend-u64) · [`bend-i64`](https://github.com/phenomenon0/bend-i64) · [`bend-loops`](https://github.com/phenomenon0/bend-loops) · [`bend-labs`](https://github.com/phenomenon0/bend-labs) | Exact CPython 3.11 parser &amp; verified Python→Bend translator, pure-Bend checked 64-bit integer libraries, and proof-preserving research loops. |
-| **Storage &amp; Transport** | [`vectordb`](https://github.com/phenomenon0/vectordb) · [`MacHoma`](https://github.com/phenomenon0/MacHoma) · [`wshard`](https://github.com/phenomenon0/wshard) | Pure Go HNSW/DiskANN multi-tenant vector database, experimental native Homa transport (`IPv4/146`) for macOS/Linux in Go, and one-file robotics/RL episode shards with LeRobot bridge. |
+| **Storage &amp; Transport** | [`vectordb`](https://github.com/phenomenon0/vectordb) · [`MacHoma`](https://github.com/phenomenon0/MacHoma) · [`wshard`](https://github.com/OmenWorks/wshard) | Pure Go HNSW/DiskANN multi-tenant vector database, experimental native Homa transport (`IPv4/146`) for macOS/Linux in Go, and one-file robotics/RL episode shards with LeRobot bridge. |
 | **Local Compute &amp; Graphics** | [`shader-msl-verify`](https://github.com/phenomenon0/shader-msl-verify) · [`svg-os`](https://github.com/phenomenon0/svg-os) · [`rawbuffers`](https://github.com/phenomenon0/rawbuffers) | Apple Silicon Metal verification harness, Rust/WASM SVG document engine, and single-header C terminal graphics library. |
 | **Research &amp; Visual Writing** | [`deep-dives`](https://github.com/phenomenon0/deep-dives) · [`Manifold-constrained`](https://github.com/phenomenon0/Manifold-constrained) | Interactive systems deep dives and Manifold-Constrained Quantized MoE architecture notes. |
 
