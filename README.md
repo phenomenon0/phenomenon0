@@ -46,19 +46,21 @@ AI systems, GPU inference, quantization, and security engineer. Founder of **[Om
 
 ---
 
-### Upstream Open Source (`22` Merged PRs · `12` Codebases, Dec 2026)
+### Upstream Kernels, Data Infra &amp; Security Fixes (`22` Landed · `12` Codebases)
 
-| Repository | Merged PR(s) | Scope |
+| Codebase | What Landed | Ref |
 |---|---|---|
-| [`lance-format/lance`](https://github.com/lance-format/lance/pull/12808) | `#12808`, `#12807` | Rust F16C SIMD kernels (`f16` dot, cosine, `norm_l2`, `+1,487/-50`); manifest symlink resolution |
-| [`datologyai/zephon`](https://github.com/datologyai/zephon/pull/213) | `#213` | Byte-offset indexing for deterministic JSONL foundation-model training shards (`+721/-99`) |
-| [`llvm/llvm-project`](https://github.com/llvm/llvm-project/pull/251959) | `#251959` | `[Object]` Validate GPU `OffloadBinary` entry count and alignment |
-| [`google/perfetto`](https://github.com/google/perfetto/pull/9681) | `#9681` | `protozero`: fix out-of-bounds read in `TextToProto ErrorReporter::ExtractLine` |
-| [`PCRE2Project/pcre2`](https://github.com/PCRE2Project/pcre2/pull/1136) · [`harfbuzz/harfbuzz`](https://github.com/harfbuzz/harfbuzz/pull/6992) | `#1136`, `#6992` | JIT invalid-UTF rejection (`PT_UCNC`/`PT_PXXDIGIT`); `ItemVariationStore` int64 delta clamping |
-| [`lz4/lz4`](https://github.com/lz4/lz4/pull/2344) · [`nih-at/libzip`](https://github.com/nih-at/libzip/pull/708) · [`libarchive`](https://github.com/libarchive/libarchive/pull/3947) | `#2295–96`, `#2344–45`, `#707–710`, `#3947` | 32-bit pointer wraparound, stream/HC dict guards, OOB reads, Huffman bounds &amp; OOM cleanup |
-| [`apache/wicket`](https://github.com/apache/wicket/pull/2179) · [`ntop/nDPI`](https://github.com/ntop/nDPI/pull/3366) · [`c-ares`](https://github.com/c-ares/c-ares/pull/1458) | `#2177–79`, `#3366`, `#1458–59` | Path/symlink traversal &amp; CSP hardening; TLSF stack buffer overflow fix; URI/Windows hardening |
+| **Lance** | **Rust F16C SIMD kernels** (`f16` dot, cosine, `norm_l2`, `+1,487/-50`) &amp; local manifest symlink resolution | [`#12808`](https://github.com/lance-format/lance/pull/12808) · [`#12807`](https://github.com/lance-format/lance/pull/12807) |
+| **Zephon (DatologyAI)** | **Deterministic JSONL shard byte-offset indexing** for foundation-model training (`+721/-99`) | [`#213`](https://github.com/datologyai/zephon/pull/213) |
+| **LLVM** | **Compiler/object safety:** GPU `OffloadBinary` entry-count &amp; alignment validation in `libObject` | [`#251959`](https://github.com/llvm/llvm-project/pull/251959) |
+| **Google Perfetto** | **Memory-safety fix:** out-of-bounds read in `protozero` `TextToProto ErrorReporter::ExtractLine` | [`#9681`](https://github.com/google/perfetto/pull/9681) |
+| **PCRE2** · **HarfBuzz** | **JIT &amp; integer-overflow fixes:** JIT invalid-UTF rejection (`PT_UCNC`/`PT_PXXDIGIT`); `ItemVariationStore` `int64` delta clamp | [`#1136`](https://github.com/PCRE2Project/pcre2/pull/1136) · [`#6992`](https://github.com/harfbuzz/harfbuzz/pull/6992) |
+| **LZ4** | **Codec &amp; pointer-safety fixes:** stream/HC dict guards &amp; 32-bit pointer wraparound in `LZ4F_st_update` / `lz4hc` | [`#2295`](https://github.com/lz4/lz4/pull/2295) · [`#2296`](https://github.com/lz4/lz4/pull/2296) · [`#2344`](https://github.com/lz4/lz4/pull/2344) · [`#2345`](https://github.com/lz4/lz4/pull/2345) |
+| **libzip** · **libarchive** | **Archive parser hardening:** OOB reads, `zipcmp` signed overflow, OOM cleanup &amp; empty LZX Huffman guard | [`#707`](https://github.com/nih-at/libzip/pull/707) · [`#708`](https://github.com/nih-at/libzip/pull/708) · [`#709`](https://github.com/nih-at/libzip/pull/709) · [`#710`](https://github.com/nih-at/libzip/pull/710) · [`#3947`](https://github.com/libarchive/libarchive/pull/3947) |
+| **Apache Wicket** | **Web security fixes:** CSP delimiter injection, `NestedFolders` path traversal &amp; `ZipResourceStream` symlink block | [`#2177`](https://github.com/apache/wicket/pull/2177) · [`#2178`](https://github.com/apache/wicket/pull/2178) · [`#2179`](https://github.com/apache/wicket/pull/2179) |
+| **nDPI** · **c-ares** | **Network security fixes:** TLSF stack buffer overflow, oversized punycode/URI hardening &amp; Windows `NET_LUID` init | [`#3366`](https://github.com/ntop/nDPI/pull/3366) · [`#1458`](https://github.com/c-ares/c-ares/pull/1458) · [`#1459`](https://github.com/c-ares/c-ares/pull/1459) |
 
-*Open AI-performance PRs:* [`thinking-machines-lab/tinker-cookbook#1072`](https://github.com/thinking-machines-lab/tinker-cookbook/pull/1072) (MXFP4 bucketize), [`frisson-labs/Reyn#1`](https://github.com/frisson-labs/Reyn/pull/1) (zero-sync cached KV), [`braintrustdata/lingua#705`](https://github.com/braintrustdata/lingua/pull/705).
+*Open performance patches in review:* [`thinking-machines-lab/tinker-cookbook#1072`](https://github.com/thinking-machines-lab/tinker-cookbook/pull/1072) (MXFP4 bucketize kernel), [`frisson-labs/Reyn#1`](https://github.com/frisson-labs/Reyn/pull/1) (zero-sync KV-cache inference), [`braintrustdata/lingua#705`](https://github.com/braintrustdata/lingua/pull/705) (Anthropic/OpenAI protocol fix).
 
 ---
 
