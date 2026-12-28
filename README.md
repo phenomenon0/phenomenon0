@@ -46,7 +46,7 @@ AI systems, GPU inference, quantization, and security engineer. Founder of **[Om
 
 ---
 
-### Upstream Kernels, Data Infra &amp; Security Fixes (`22` Landed · `12` Codebases)
+### Open-Source Kernels, Data Infra &amp; Security Fixes (`22` Landed · `12` Codebases)
 
 | Codebase | What Landed | Ref |
 |---|---|---|
